@@ -1,1 +1,18 @@
-{"apps":[],"settings":{"brand_name":"L MODS || OFFICIAL","description":"KATALOG APLIKASI"}}
+{
+  "apps": [],
+  "settings": {
+    "brand_name": "L MODS || OFFICIAL",
+    "description": "KATALOG APLIKASI",
+    "profile_url": "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/43a67b76-b27f-4227-9b9b-08c0bf4119f5.png",
+    "ad_url": "",
+    "tutorial_url": "",
+    "categories": [
+      "Aplikasi Mod",
+      "Games",
+      "Streaming",
+      "Music",
+      "Tools"
+    ],
+    "social_links": []
+  }
+}
