@@ -1,6 +1,20 @@
 {
   "apps": [
     {
+      "name": "Az Screen Recorder",
+      "version": "6.9.18",
+      "mod_info": "SUPPORT 144FPS \nSUPPORT 1080P \nPREMIUM",
+      "image_url": "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/6c420373-8a53-4bcd-b600-194955cb75e4.png",
+      "download_url": "https://move2link.co/3a1b96f",
+      "category": "Streaming",
+      "screenshots": [
+        "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/2e622983-5111-4ce0-a66c-167300f4741d.jpeg",
+        "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/4b769769-bc7e-480a-b6d3-3eb566921685.jpeg"
+      ],
+      "id": "ac4d6346-0414-4826-a836-31267e9d76ec",
+      "created_at": "2026-12-06T18:16:57.867Z"
+    },
+    {
       "name": "Dongha",
       "version": "1.7.7",
       "mod_info": "• SUPPORT LOGIN ✅\n• PREMIUM UNCLOK\n• SUPPORT WATCH 1080P",
