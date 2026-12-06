@@ -1,5 +1,16 @@
 {
-  "apps": [],
+  "apps": [
+    {
+      "name": "Dongha",
+      "version": "1.7.7",
+      "mod_info": "• SUPPORT LOGIN ✅\n• PREMIUM UNCLOK\n• SUPPORT WATCH 1080P",
+      "image_url": "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/bfcf1973-37d2-4e0a-815c-ce179e8ab0ad.jpeg",
+      "download_url": "https://move2link.co/cb7e4dc",
+      "category": "Aplikasi Mod",
+      "id": "53f1981d-fe75-4418-ac86-896e91ed176a",
+      "created_at": "2026-12-06T12:36:14.204Z"
+    }
+  ],
   "settings": {
     "brand_name": "L MODS || OFFICIAL",
     "description": "KATALOG APLIKASI",
