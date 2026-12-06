@@ -13,6 +13,12 @@
       "Music",
       "Tools"
     ],
-    "social_links": []
+    "social_links": [
+      {
+        "name": "Telegram",
+        "emoji": "",
+        "url": "https://t.me/lmodss"
+      }
+    ]
   }
 }
