@@ -1,6 +1,17 @@
 {
   "apps": [
     {
+      "name": "Dua Saudari",
+      "version": "6.9.18",
+      "description": "kehidupan santai bersama mereka!!",
+      "image_url": "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/176e1e8b-05eb-41cc-86ec-94aec9675e8f.jpeg",
+      "download_url": "https://move2link.co/aed39f7",
+      "category": "Games H",
+      "screenshots": [],
+      "id": "a9bd49e1-68de-471f-b906-74cd8621ffcc",
+      "created_at": "2027-01-01T12:35:24.421Z"
+    },
+    {
       "name": "Train",
       "version": "11.4.5",
       "description": "simulasi game train di mainin jir🫢",
