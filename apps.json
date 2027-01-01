@@ -1,6 +1,17 @@
 {
   "apps": [
     {
+      "name": "2 Keponakan",
+      "version": "1.0.7",
+      "description": "Sub indo 🇮🇩",
+      "image_url": "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/742977b3-f82b-46fd-8de9-c5aa21b0e61a.jpeg",
+      "download_url": "https://sfl.gl/r3NRd",
+      "category": "Games H",
+      "screenshots": [],
+      "id": "53064f1d-ec09-4121-af22-88f1c911f284",
+      "created_at": "2027-01-01T17:21:35.740Z"
+    },
+    {
       "name": "Dua Saudari",
       "version": "6.9.18",
       "description": "kehidupan santai bersama mereka!!",
