@@ -1,17 +1,13 @@
 {
   "apps": [],
   "settings": {
-    "brand_name": "L MODS || OFFICIAL",
-    "description": "KATALOG APLIKASI",
+    "brand_name": "L GAMING",
+    "description": "KATALOG GAME",
     "profile_url": "https://raw.githubusercontent.com/LMODS-OFFICIAL/lmods-official.github.io/main/images/c2667008-f75a-4e59-8d3d-4de5bd6b5b9f.png",
     "ad_url": "",
     "tutorial_url": "https://jpst.it/5iMeQ",
     "categories": [
-      "Aplikasi Mod",
-      "Games H",
-      "Streaming",
-      "Music",
-      "Tools"
+      "Games H"
     ],
     "social_links": [
       {
